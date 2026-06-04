@@ -30,13 +30,13 @@ class AppDelegate: NSObject, NSApplicationDelegate {
             statusItem.button?.superview?.addSubview(customButton)
             statusItem.button?.removeFromSuperview()
 //            customButton.image = NSImage(systemSymbolName: "speaker.wave.2", accessibilityDescription: "lizard")
-            customButton.title = "🦎"
+            customButton.title = "👍"
             customButton.leftClickAction = { [weak self] in self?.playAudio() }
             customButton.rightClickMenu = constructMenu()
             customButton.target = self
         }
         
-        guard let audioURL = Bundle.main.url(forResource: "lizard", withExtension: "wav") else {
+        guard let audioURL = Bundle.main.url(forResource: "lgtm", withExtension: "mp3") else {
             print("Audio file not found")
             return
         }
